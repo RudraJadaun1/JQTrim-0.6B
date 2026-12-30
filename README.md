@@ -1,5 +1,10 @@
 ![JQTrim-0.6B](assets/title_banner.png)
 
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-rudrajadaun%2FJQTrim--0.6B-FFD21E?style=for-the-badge)](https://huggingface.co/rudrajadaun/JQTrim-0.6B)
+[![GitHub](https://img.shields.io/badge/GitHub-RudraJadaun1%2FJQTrim--0.6B-181717?style=for-the-badge&logo=github)](https://github.com/RudraJadaun1/JQTrim-0.6B)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-58a6ff?style=for-the-badge)](https://github.com/RudraJadaun1/JQTrim-0.6B/blob/main/LICENSE)
+[![CI](https://github.com/RudraJadaun1/JQTrim-0.6B/actions/workflows/ci.yml/badge.svg)](https://github.com/RudraJadaun1/JQTrim-0.6B/actions/workflows/ci.yml)
+
 # JQTrim-0.6B
 
 **Hugging Face:** [`rudrajadaun/JQTrim-0.6B`](https://huggingface.co/rudrajadaun/JQTrim-0.6B) · **Ollama:** `ollama run hf.co/rudrajadaun/JQTrim-0.6B:Q4_K_M`
@@ -87,8 +92,9 @@ Provenance: `nl2jq-bench@1.0.0` SHA-256 `25e7c01360707b30df93e7c1ed26997b3bb3ee7
 
 | File | Quant | Size | `llama-bench` (12-core CPU) |
 |---|---|---:|---|
-| `JQTrim-0.6B-Q4_K_M.gguf` | `Q4_K_M` | **378.33 MiB** | `pp350`: **360.05 tok/s** · `tg32`: **76.86 tok/s** (~0.42s/filter) |
-| `JQTrim-0.6B-Q8_0.gguf` | `Q8_0` | **609.83 MiB** | Near-lossless quantization |
+| [`JQTrim-0.6B-Q4_K_M.gguf`](https://huggingface.co/rudrajadaun/JQTrim-0.6B/blob/main/JQTrim-0.6B-Q4_K_M.gguf) | `Q4_K_M` | **378.33 MiB** | `pp350`: **360.05 tok/s** · `tg32`: **76.86 tok/s** (~0.42s/filter) |
+| [`JQTrim-0.6B-Q8_0.gguf`](https://huggingface.co/rudrajadaun/JQTrim-0.6B/blob/main/JQTrim-0.6B-Q8_0.gguf) | `Q8_0` | **609.83 MiB** | Near-lossless quantization |
+| [`model.safetensors`](https://huggingface.co/rudrajadaun/JQTrim-0.6B/blob/main/model.safetensors) | `bfloat16` | **1.11 GiB** | Full Hugging Face weights (310 tensors) |
 
 **50-item `Q4_K_M` vs `bfloat16` parity check (`val_internal`):** **`100.0%` exact valid (`30/30`)**, **`100.0%` exact pass@1 (`30/30`)**, **`100.0%` trim valid exec (`20/20`)**, **`94.91%` compression**, **`86.3%` recall**.
 
