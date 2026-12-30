@@ -1,0 +1,71 @@
+{
+  "best_name": "round2_sft",
+  "best_score": 0.9048,
+  "source": "/content/jqtrim/outputs/round2_sft/final",
+  "grpo_completed": false,
+  "candidates": [
+    {
+      "name": "grpo_r0",
+      "score": 0.6675,
+      "hard_ood_valid": 0.7692,
+      "hard_ood_exact": 0.5172,
+      "hard_ood_t5": 0.4483,
+      "hard_ood_trim_rec": 0.8976,
+      "hard_ood_trim_comp": 94.24,
+      "hard_ood_tiers": {
+        "T1": 0.75,
+        "T2": 0.375,
+        "T3": 0.24,
+        "T4": 0.8333,
+        "T5": 0.4483
+      },
+      "vi_valid": 0.9941,
+      "vi_exact": 0.9897,
+      "vi_t5": 1.0,
+      "vi_trim_rec": 0.9594,
+      "vi_trim_comp": 94.15
+    },
+    {
+      "name": "refine_sft",
+      "score": 0.8219,
+      "hard_ood_valid": 0.8974,
+      "hard_ood_exact": 0.7241,
+      "hard_ood_t5": 0.7241,
+      "hard_ood_trim_rec": 0.9549,
+      "hard_ood_trim_comp": 95.57,
+      "hard_ood_tiers": {
+        "T1": 1.0,
+        "T2": 0.25,
+        "T3": 0.48,
+        "T4": 0.9167,
+        "T5": 0.7241
+      },
+      "vi_valid": 0.998,
+      "vi_exact": 0.9966,
+      "vi_t5": 1.0,
+      "vi_trim_rec": 0.9679,
+      "vi_trim_comp": 94.22
+    },
+    {
+      "name": "round2_sft",
+      "score": 0.9048,
+      "hard_ood_valid": 0.9872,
+      "hard_ood_exact": 0.8966,
+      "hard_ood_t5": 0.8621,
+      "hard_ood_trim_rec": 0.8987,
+      "hard_ood_trim_comp": 96.92,
+      "hard_ood_tiers": {
+        "T1": 1.0,
+        "T2": 1.0,
+        "T3": 0.64,
+        "T4": 1.0,
+        "T5": 0.8621
+      },
+      "vi_valid": 0.998,
+      "vi_exact": 0.9931,
+      "vi_t5": 1.0,
+      "vi_trim_rec": 0.9646,
+      "vi_trim_comp": 94.12
+    }
+  ]
+}

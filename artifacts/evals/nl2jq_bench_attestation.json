@@ -1,0 +1,41 @@
+{
+  "model_name": "JQTrim-0.6B",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "selected_checkpoint": "round2_sft",
+  "benchmark": "gauthierpiarrette/nl2jq-bench@1.0.0",
+  "benchmark_sha256": "25e7c01360707b30df93e7c1ed26997b3bb3ee7840a093d024bb4d16f489c5de",
+  "predictions_file": "nl2jq_bench_predictions.jsonl",
+  "predictions_sha256": "3ae84174494e8dbe9108e13fc836da67dc176d86eac2440f34708b99e6c21e6d",
+  "jq_version": "jq-1.7.1",
+  "timestamp_utc": "2026-12-30T04:38:07.627282+00:00",
+  "single_one_shot_evaluation": true,
+  "tuning_on_ood_benchmark": false,
+  "zero_leak_audit": {
+    "sft_train_hits": 0,
+    "grpo_train_hits": 0,
+    "val_internal_hits": 0,
+    "round2_sft_hits": 0,
+    "round2_grpo_hits": 0
+  },
+  "results": {
+    "n": 400,
+    "passed_count": 162,
+    "valid_count": 303,
+    "pass@1": 0.405,
+    "valid@1": 0.7575,
+    "by_tier_pass@1": {
+      "T1": 0.5167,
+      "T2": 0.55,
+      "T3": 0.42,
+      "T4": 0.3125,
+      "T5": 0.15
+    },
+    "by_tier_valid@1": {
+      "T1": 0.7833,
+      "T2": 0.86,
+      "T3": 0.75,
+      "T4": 0.775,
+      "T5": 0.55
+    }
+  }
+}

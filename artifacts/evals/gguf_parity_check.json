@@ -1,0 +1,14 @@
+{
+  "binary": "/content/llama.cpp/build/bin/llama-completion",
+  "gguf_file": "JQTrim-0.6B-Q4_K_M.gguf",
+  "gguf_size_mb": 378.33,
+  "n_exact": 30,
+  "n_trim": 20,
+  "exact_valid_rate": 1.0,
+  "exact_pass@1": 1.0,
+  "trim_exec_rate": 1.0,
+  "trim_avg_entity_recall": 0.863,
+  "trim_avg_compression_pct": 94.91,
+  "avg_inference_ms": 4432.4,
+  "wall_s": 151.6
+}

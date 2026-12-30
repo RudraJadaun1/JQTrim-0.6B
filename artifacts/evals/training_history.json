@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "Qwen3-0.6B\nBase",
+    "exact_pass@1": 0.0059,
+    "t5_pass@1": 0.0357,
+    "trim_recall": 0.014
+  },
+  {
+    "stage": "SFT Ep1\n(46.5k rows)",
+    "exact_pass@1": 0.9863,
+    "t5_pass@1": 1.0,
+    "trim_recall": 0.9239
+  },
+  {
+    "stage": "GRPO r0\n(1.6k\u00d78)",
+    "exact_pass@1": 0.9897,
+    "t5_pass@1": 1.0,
+    "trim_recall": 0.9594
+  },
+  {
+    "stage": "Refine SFT\n(Nat. Eng)",
+    "exact_pass@1": 0.9966,
+    "t5_pass@1": 1.0,
+    "trim_recall": 0.9679
+  },
+  {
+    "stage": "Round 2 SFT\n(Final Best)",
+    "exact_pass@1": 0.9931,
+    "t5_pass@1": 1.0,
+    "trim_recall": 0.9646
+  }
+]

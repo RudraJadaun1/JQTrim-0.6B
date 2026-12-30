@@ -1,0 +1,66 @@
+{
+  "nl2jq_bench_sha256": "25e7c01360707b30df93e7c1ed26997b3bb3ee7840a093d024bb4d16f489c5de",
+  "forbidden_counts": {
+    "bench_requests": 400,
+    "bench_canaries": 400,
+    "bench_keys": 623,
+    "jqbench_requests": 15338,
+    "mcptrim_intents": 60
+  },
+  "files": [
+    {
+      "file": "sft_train.jsonl",
+      "total_checked": 46486,
+      "total_hits": 0,
+      "kept_after_purge": 46486,
+      "purged": 0,
+      "hits": {
+        "nl2jq_bench_request": 0,
+        "nl2jq_bench_canary": 0,
+        "nl2jq_bench_program": 0,
+        "nl2jq_bench_domain_synth": 0,
+        "jqbench_request": 0,
+        "jqbench_program": 0,
+        "mcptrim_ood_domain": 0,
+        "mcptrim_ood_intent": 0,
+        "synth_field_overlap_with_bench": 0
+      }
+    },
+    {
+      "file": "grpo_train.jsonl",
+      "total_checked": 20072,
+      "total_hits": 0,
+      "kept_after_purge": 20072,
+      "purged": 0,
+      "hits": {
+        "nl2jq_bench_request": 0,
+        "nl2jq_bench_canary": 0,
+        "nl2jq_bench_program": 0,
+        "nl2jq_bench_domain_synth": 0,
+        "jqbench_request": 0,
+        "jqbench_program": 0,
+        "mcptrim_ood_domain": 0,
+        "mcptrim_ood_intent": 0,
+        "synth_field_overlap_with_bench": 0
+      }
+    },
+    {
+      "file": "val_internal.jsonl",
+      "total_checked": 507,
+      "total_hits": 0,
+      "kept_after_purge": 507,
+      "purged": 0,
+      "hits": {
+        "nl2jq_bench_request": 0,
+        "nl2jq_bench_canary": 0,
+        "nl2jq_bench_program": 0,
+        "nl2jq_bench_domain_synth": 0,
+        "jqbench_request": 0,
+        "jqbench_program": 0,
+        "mcptrim_ood_domain": 0,
+        "mcptrim_ood_intent": 0,
+        "synth_field_overlap_with_bench": 0
+      }
+    }
+  ]
+}

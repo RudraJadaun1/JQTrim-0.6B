@@ -1,0 +1,42 @@
+{
+  "jq_version": "jq-1.7.1",
+  "corpus_counts": {
+    "A_nl2jq": 18000,
+    "B_real_api": 6196,
+    "C_t5_synth": 11940,
+    "D_idioms": 2500,
+    "E_adversarial": 3500
+  },
+  "sft_train_rows": 42136,
+  "grpo_train_rows": 16000,
+  "val_internal_rows": 516,
+  "sft_tier_dist": {
+    "1": 1917,
+    "2": 7766,
+    "3": 8432,
+    "4": 9952,
+    "5": 14069
+  },
+  "sft_mode_dist": {
+    "exact": 35693,
+    "trim_safe": 2752,
+    "trim_strict": 3691
+  },
+  "grpo_corpus_dist": {
+    "adversarial": 1515,
+    "idioms": 1068,
+    "nl2jq": 6861,
+    "real_api": 1521,
+    "t5_synth": 5035
+  },
+  "grpo_mode_dist": {
+    "exact": 13875,
+    "trim_safe": 975,
+    "trim_strict": 1150
+  },
+  "val_mode_dist": {
+    "exact": 300,
+    "trim_safe": 87,
+    "trim_strict": 129
+  }
+}

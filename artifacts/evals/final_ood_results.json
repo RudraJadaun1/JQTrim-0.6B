@@ -1,0 +1,134 @@
+{
+  "model_path": "/content/jqtrim/outputs/best",
+  "jq_version": "jq-1.7.1",
+  "gpu": "NVIDIA L4",
+  "nl2jq_bench": {
+    "benchmark": "nl2jq-bench@1.0.0",
+    "sha256": "25e7c01360707b30df93e7c1ed26997b3bb3ee7840a093d024bb4d16f489c5de",
+    "jq_version": "jq-1.7.1",
+    "timestamp_utc": "2026-12-30T04:38:07.627282+00:00",
+    "n": 400,
+    "passed_count": 162,
+    "valid_count": 303,
+    "elapsed_s": 30.97,
+    "pass@1": 0.405,
+    "valid@1": 0.7575,
+    "by_tier_counts": {
+      "T1": 60,
+      "T2": 100,
+      "T3": 100,
+      "T4": 80,
+      "T5": 60
+    },
+    "by_tier_pass@1": {
+      "T1": 0.5167,
+      "T2": 0.55,
+      "T3": 0.42,
+      "T4": 0.3125,
+      "T5": 0.15
+    },
+    "by_tier_valid@1": {
+      "T1": 0.7833,
+      "T2": 0.86,
+      "T3": 0.75,
+      "T4": 0.775,
+      "T5": 0.55
+    },
+    "predictions_file": "/content/jqtrim/outputs/final_ood/nl2jq_bench_predictions.jsonl"
+  },
+  "jqbench": {
+    "jqStackEasy": {
+      "n": 200,
+      "elapsed_s": 17.53,
+      "valid_exec_rate": 0.445,
+      "pass@1": 0.115
+    },
+    "jqStack": {
+      "n": 200,
+      "elapsed_s": 19.42,
+      "valid_exec_rate": 0.37,
+      "pass@1": 0.045
+    },
+    "jqSpider": {
+      "n": 0,
+      "elapsed_s": 0.0,
+      "valid_exec_rate": 0.0,
+      "pass@1": 0.0
+    }
+  },
+  "mcptrim_ood": {
+    "benchmark": "MCPTrim-OOD (12 unseen APIs)",
+    "n": 300,
+    "elapsed_s": 41.5,
+    "valid_exec_rate": 0.9067,
+    "exact_match_rate": 0.12,
+    "identity_cheat_rate": 0.0,
+    "trim_exec_rate": 0.9208,
+    "trim_avg_compression_pct": 91.98,
+    "trim_avg_entity_recall": 0.6323,
+    "truncation_baseline_entity_recall": 0.1617,
+    "trim_value_hallucination_rate": 0.0,
+    "by_domain": {
+      "cloudflare": {
+        "exec": 1.0,
+        "recall": 0.966,
+        "comp_pct": 86.7
+      },
+      "confluence": {
+        "exec": 1.0,
+        "recall": 0.862,
+        "comp_pct": 89.9
+      },
+      "datadog": {
+        "exec": 1.0,
+        "recall": 0.762,
+        "comp_pct": 95.4
+      },
+      "discord": {
+        "exec": 0.96,
+        "recall": 0.892,
+        "comp_pct": 85.8
+      },
+      "linear": {
+        "exec": 0.28,
+        "recall": 0.0,
+        "comp_pct": 100.0
+      },
+      "notion": {
+        "exec": 1.0,
+        "recall": 0.192,
+        "comp_pct": 96.8
+      },
+      "sendgrid": {
+        "exec": 0.84,
+        "recall": 0.458,
+        "comp_pct": 93.3
+      },
+      "sentry": {
+        "exec": 1.0,
+        "recall": 0.883,
+        "comp_pct": 95.9
+      },
+      "shopify": {
+        "exec": 1.0,
+        "recall": 0.553,
+        "comp_pct": 97.4
+      },
+      "supabase": {
+        "exec": 0.8,
+        "recall": 0.8,
+        "comp_pct": 93.2
+      },
+      "twilio": {
+        "exec": 1.0,
+        "recall": 0.872,
+        "comp_pct": 93.3
+      },
+      "vercel": {
+        "exec": 1.0,
+        "recall": 0.669,
+        "comp_pct": 97.1
+      }
+    }
+  }
+}

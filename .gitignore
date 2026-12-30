@@ -1,0 +1,33 @@
+# Python / virtualenvs / caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+logs/
+bin/
+
+# Model weights, archives, and temporary bundles (hosted on Hugging Face Hub)
+*.tar
+*.tar.gz
+*.zip
+*.gguf
+*.safetensors
+*.bin
+*.ipynb
+.env
+.env.*
+
+# Ignore heavy artifacts, keep lightweight verified eval & audit provenance
+artifacts/*
+!artifacts/evals/
+artifacts/evals/*
+!artifacts/evals/*.json
+!artifacts/evals/nl2jq_bench_predictions.jsonl
+!artifacts/evals/cpu_bench.txt
+!artifacts/datasets/
+artifacts/datasets/*
+!artifacts/datasets/contamination_audit.json
+!artifacts/datasets/dataset_summary.json
